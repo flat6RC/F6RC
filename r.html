@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Rally Route</title>
+  <script type="module" crossorigin src="./assets/drive-D1uiLx7H.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/send-file-DnuCDBLe.js">
+  <link rel="modulepreload" crossorigin href="./assets/gpx-DqkpTjXc.js">
+  <link rel="stylesheet" crossorigin href="./assets/send-file-C7cqdH4m.css">
+  <link rel="stylesheet" crossorigin href="./assets/gpx-CIGW-MKW.css">
+</head>
+<body>
+  <main class="drive">
+    <div class="sign" id="drive-sign">
+      <div class="sign-name" id="drive-name">Rally route</div>
+      <div class="sign-sub" id="drive-distance"></div>
+    </div>
+    <div id="drive-status" class="status" role="status" aria-live="polite"></div>
+    <div id="drive-warning" class="note note-warn" role="alert" hidden>This route may differ from the organizer's — check with them before you set off.</div>
+    <div id="map" aria-label="Route map"></div>
+    <button id="open-osmand-btn" class="btn btn-primary btn-go" disabled>Open in OsmAnd</button>
+    <ol class="steps" id="drive-steps">
+      <li>Tap Open in OsmAnd.</li>
+      <li>Choose OsmAnd in the list.</li>
+      <li>In OsmAnd, start navigation along the track.</li>
+      <li>Plug in CarPlay.</li>
+    </ol>
+    <p class="hint">
+      <a href="#" id="download-gpx" aria-disabled="true">Download GPX</a> if OsmAnd isn't in the list.
+      First time? <a href="./ready.html">Get set up</a>.
+    </p>
+  </main>
+</body>
+</html>

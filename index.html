@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Rally Route — Plan</title>
+  <script type="module" crossorigin src="./assets/plan-BDZqyKEd.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/send-file-DnuCDBLe.js">
+  <link rel="modulepreload" crossorigin href="./assets/gpx-DqkpTjXc.js">
+  <link rel="stylesheet" crossorigin href="./assets/send-file-C7cqdH4m.css">
+  <link rel="stylesheet" crossorigin href="./assets/gpx-CIGW-MKW.css">
+</head>
+<body>
+  <div class="plan">
+    <section class="plan-panel" aria-label="Route">
+      <div class="plan-row">
+        <label class="visually-hidden" for="route-name">Route name</label>
+        <input id="route-name" class="name-input" autocomplete="off" aria-label="Route name">
+      </div>
+      <div class="plan-row">
+        <span id="distance" class="distance" aria-live="polite"></span>
+      </div>
+      <p id="route-hint" class="hint">Tap the map to place points in driving order. Drag a point to move it. Tap the line to add a point that pulls the route onto a road.</p>
+      <div id="route-status" class="note note-error" role="status"></div>
+      <div class="plan-row">
+        <button id="share-btn" class="btn btn-primary" disabled>Share route</button>
+        <button id="undo-btn" class="btn" disabled>Undo last point</button>
+        <button id="new-btn" class="btn">New route</button>
+      </div>
+      <details class="saved" id="saved">
+        <summary>My routes</summary>
+        <ul id="saved-list"></ul>
+        <div id="store-status" class="note note-error" role="status"></div>
+        <div class="plan-row">
+          <button id="export-btn" class="btn">Export all</button>
+          <label class="btn" for="import-file">Import</label>
+          <input id="import-file" type="file" accept=".json,application/json" hidden>
+        </div>
+      </details>
+      <p class="hint">Members setting up for the first time: send them the <a href="./ready.html">get-ready page</a> before the rally.</p>
+    </section>
+    <div id="map" aria-label="Map"></div>
+  </div>
+
+  <dialog id="share-panel" class="share" aria-label="Share route">
+    <div class="share-extra">
+      <h2 style="font-size:26px;margin-bottom:8px">Share at the meeting point</h2>
+      <p class="hint">Drivers scan this with their iPhone camera.</p>
+    </div>
+    <div class="qr-wrap"><canvas id="qr" aria-label="QR code for the route link"></canvas></div>
+    <div id="share-warning" class="note note-warn"></div>
+    <div class="plan-row" style="margin-top:10px">
+      <button id="fullscreen-btn" class="btn btn-primary">Full screen</button>
+      <button id="close-share-btn" class="btn">Close</button>
+    </div>
+    <div class="share-extra" style="margin-top:12px;display:grid;gap:8px">
+      <input id="share-url" class="share-url" readonly aria-label="Route link">
+      <div class="plan-row">
+        <button id="copy-btn" class="btn">Copy link</button>
+        <button id="send-gpx-btn" class="btn">Send GPX</button>
+      </div>
+      <p class="hint">Send GPX gives you the exact route file to AirDrop to anyone whose phone can't load the link.</p>
+    </div>
+  </dialog>
+
+  <style>.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}</style>
+</body>
+</html>
